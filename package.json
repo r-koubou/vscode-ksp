@@ -115,7 +115,7 @@
         "ms-dotnettools.vscode-dotnet-runtime"
     ],
     "devDependencies": {
-        "@types/node": "22.20.6",
+        "@types/node": "22.20.7",
         "@types/vscode": "1.108.1",
         "@typescript-eslint/eslint-plugin": "8.74.0",
         "@typescript-eslint/parser": "8.74.0",
