@@ -121,7 +121,7 @@
         "@typescript-eslint/parser": "8.74.0",
         "@vscode/vsce": "4.1.1",
         "esbuild": "0.28.2",
-        "eslint": "10.15.0",
+        "eslint": "10.16.0",
         "typescript": "6.0.3"
     },
     "scripts": {
