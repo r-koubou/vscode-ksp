@@ -109,7 +109,7 @@
     },
     "packageManager": "pnpm@12.26.0",
     "dependencies": {
-        "vscode-languageclient": "^11.0.0"
+        "vscode-languageclient": "^12.0.0"
     },
     "extensionDependencies": [
         "ms-dotnettools.vscode-dotnet-runtime"
