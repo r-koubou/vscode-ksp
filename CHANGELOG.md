@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 1.1.14
+
+### Maintenance release
+
+- Updated dependencies version.
+
 ## Version 1.1.13
 
 ### Maintenance release
